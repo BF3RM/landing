@@ -5,7 +5,6 @@ description: > # this means to ignore newlines until "show_excerpts:"
 tagline: > # this means to ignore newlines until "show_excerpts:"
   BF3: RM is a BF3 modification with focus on teamplay, communication & combined arms
 url: "https://bf3reality.com"
-
 author:
   name: "Bf3: Reality Mod team"
 
@@ -32,7 +31,7 @@ social:
     - https://www.patreon.com/bf3realitymod
     - https://www.buymeacoffee.com/bf3reality
     - https://github.com/BF3RM
-    - https://discord.gg/realitymod
+    - https://bf3reality.com/discord
 
 defaults:
   - scope:
